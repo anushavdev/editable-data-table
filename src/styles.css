@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply m-0 bg-sand-100 font-sans text-slate-800 antialiased;
+    background-image:
+      radial-gradient(circle at top left, rgba(15, 118, 110, 0.16), transparent 25rem),
+      radial-gradient(circle at top right, rgba(245, 158, 11, 0.12), transparent 18rem),
+      linear-gradient(180deg, #fff9ef 0%, #f3f0e8 100%);
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+}
