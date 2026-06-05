@@ -16,6 +16,33 @@ npm run build
 npm run preview
 ```
 
+## GitHub Pages Deployment
+
+Repository:
+`https://github.com/anushavdev/editable-data-table.git`
+
+This project is configured for GitHub Pages with:
+- Vite base path set to `/editable-data-table/`
+- `homepage` set in `package.json`
+- `deploy` script using `gh-pages`
+- GitHub Actions workflow for automatic deployment on push to `main`
+
+Automatic deployment:
+
+- Push the project to the `main` branch
+- In GitHub repository settings, make sure Pages is set to `GitHub Actions`
+- The workflow in `.github/workflows/deploy.yml` will build and publish the site
+
+Manual deployment:
+
+```bash
+npm install
+npm run deploy
+```
+
+After deployment, enable GitHub Pages in the repository settings if needed and use:
+`https://anushavdev.github.io/editable-data-table/`
+
 ## Features
 
 - Inline editing for text fields such as `name`, `email`, `department`, and `status`
